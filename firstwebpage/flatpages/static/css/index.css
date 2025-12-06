@@ -1,0 +1,142 @@
+/* Основные стили страницы */
+body {
+    background: #1abc9c;
+    font-family: Tahoma, Arial, sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 20px;
+}
+
+.content {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px;
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Заголовок первого уровня с засечками */
+h1 {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 42px;
+    text-align: center;
+    color: #2c3e50;
+    margin-bottom: 30px;
+    border-bottom: 3px solid #3498db;
+    padding-bottom: 15px;
+}
+
+h2 {
+    font-size: 26px;
+    color: #34495e;
+    margin-top: 25px;
+    line-height: 1.4;
+}
+
+h3 {
+    font-size: 20px;
+    color: #7f8c8d;
+    font-style: italic;
+    margin-bottom: 25px;
+}
+
+/* Подзаголовки четвертого уровня */
+h4.list-header {
+    font-size: 18px !important;
+    color: #e74c3c;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Параграфы */
+p {
+    font-size: 18px;
+    margin-bottom: 15px;
+    line-height: 1.6;
+    color: #2c3e50;
+}
+
+/* Списки */
+ul, ol {
+    margin: 15px 0 25px 40px;
+    padding-left: 20px;
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid #3498db;
+}
+
+ul li, ol li {
+    margin-bottom: 10px;
+    line-height: 1.5;
+    padding-left: 10px;
+}
+
+ul li {
+    list-style-type: square;
+    color: #2980b9;
+}
+
+ol li {
+    list-style-type: decimal;
+    color: #27ae60;
+}
+
+/* Таблица - 100% ширины с границами */
+table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 30px 0;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+    background-color: white;
+    border: 2px solid #3498db;
+}
+
+table th {
+    background: linear-gradient(135deg, #3498db, #2980b9);
+    color: white;
+    padding: 18px;
+    text-align: center;
+    border: 1px solid #2980b9;
+    font-size: 18px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+table td {
+    padding: 15px;
+    border: 1px solid #bdc3c7;
+    text-align: center;
+    font-size: 16px;
+    transition: background-color 0.3s;
+}
+
+table tr:nth-child(even) {
+    background-color: #f8f9fa;
+}
+
+table tr:nth-child(odd) {
+    background-color: white;
+}
+
+table tr:hover {
+    background-color: #e3f2fd;
+    transform: scale(1.01);
+    transition: all 0.3s ease;
+}
+
+/* Изображение */
+img {
+    height: 30px;
+    width: auto;
+    display: block;
+    margin: 30px auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    border: 3px solid #3498db;
+    padding: 5px;
+    background-color: white;
+}
